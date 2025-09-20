@@ -1,0 +1,159 @@
+body {
+  font-family: "Cairo", sans-serif;
+  background: #ffffff;
+  color: #000203;
+  direction: rtl;
+}
+header{
+  height: 20%;
+  background-image: url(../images/site\ logo.png);
+}
+
+.hero-section {
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #f7f4f8, #f5f7fa);
+  color: rgb(77, 76, 78);
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-family: 'Cursive', sans-serif;
+  font-size: 4rem;
+  text-shadow: 2px 2px 4px rgba(134, 132, 138, 0.5);
+}
+
+.hero-section p {
+  font-size: 1.5rem;
+  margin-top: 10px;
+  text-shadow: 1px 1px 2px rgba(134, 134, 141, 0.3);
+}
+
+.hero-section img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 20px;
+}
+.site-header {
+  background: linear-gradient(90deg, #80b0be, hwb(192 45% 53%));
+  padding: 1rem 0;
+}
+
+.site-header .logo {
+  color: rgb(0, 0, 2);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.site-header .nav-link {
+  color: rgb(3, 5, 10) !important;
+  margin: 0 0.5rem;
+  transition: 0.3s;
+}
+
+.site-header .nav-link:hover {
+  color: #040507 !important;
+}
+
+.hero img {
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background: #616366;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.features i {
+  transition: transform 0.3s;
+}
+
+.features i:hover {
+  transform: scale(1.2);
+}
+
+.site-footer {
+  background: #616366;
+  color: rgb(15, 14, 15);
+  text-align: center;
+  padding: 1rem 0;                         
+}
+.contact {
+  margin: 50px auto;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+  text-align: center;
+}
+
+.contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0 0;
+}
+
+.contact ul li {
+  margin: 10px 0;
+}
+
+.contact ul li a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #4dd822; */
+}
+
+.change{
+  border-radius:#99090999 ;
+  color:#91031b99;
+}
+
+/* .contact h1 {
+  color: #020303a1;
+  margin-bottom: 10px;
+}
+
+.contact h3{
+  color: #0906a5a1;
+  margin-bottom: 20px;
+}
+
+.contact ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact li {
+  margin: 12px 0;
+}
+
+.contact a { 
+  text-decoration: none;
+  font-size: 18px;
+  color: #5a0707;
+  transition: 0.3s;
+  
+}
+
+.contact a:hover {
+  color:  #001488;
+   
+}
+
+.contact i {
+  margin-left: 8px;
+  font-size: 20px;
+}
+.change{
+  border-radius:#99090999 ;
+  color:#91031b99;
+}
